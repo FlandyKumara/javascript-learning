@@ -1,0 +1,84 @@
+/* LOGO circle di navbar */
+.logo-circle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 2px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: #fff;
+}
+
+/* HERO */
+.bg-hero {
+  background: #dbe9ff; /* biru muda */
+  min-height: 220px;
+  padding: 40px 0;
+}
+
+/* SERVICES (kuning) */
+.bg-services {
+  background: #fff3cc;
+}
+
+/* ABOUT (ungu) */
+.bg-about {
+  background: #e9dff0;
+}
+
+/* CONTACT (hijau) */
+.bg-contact {
+  background: #dff3e6;
+}
+
+/* FOOTER (oranye) */
+.bg-footer {
+  background: #ffe6cc;
+}
+
+/* Generic footer bg */
+footer.bg-footer {
+  background: #ffd9b3;
+}
+
+/* tombol bulat kecil pada tiap section */
+.btn-pill {
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.25);
+  background: #fff;
+  padding: 10px 18px;
+}
+
+/* layout spacing lebih mirip contoh */
+section {
+  border-left: 1px solid rgba(0,0,0,0.06);
+  border-right: 1px solid rgba(0,0,0,0.06);
+}
+
+/* service headings */
+#services h4 {
+  margin-top: 8px;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+/* about image styling */
+#about img {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.06);
+  border: 2px solid #fff;
+}
+
+/* contact elements */
+#contact input.form-control, #contact textarea.form-control {
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+/* responsive tweaks */
+@media (max-width: 767px) {
+  .logo-circle { width:48px; height:48px; font-size:0.75rem; }
+  .bg-hero { min-height: 180px; padding: 24px 0; }
+}

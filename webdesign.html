@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ini punya jajang kepret</title>
+
+    <!-- Bootstrap 4 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR (Sticky + Glass) -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-glass py-3">
+        <div class="container">
+            <a class="navbar-brand font-weight-bold" href="#">Monster Hunter: World</a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ml-auto align-items-lg-center">
+                    <li class="nav-item mx-2"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item mx-2"><a class="nav-link" href="#">About</a></li>
+                    <li class="nav-item mx-2"><a class="nav-link" href="#">Projects</a></li>
+                    <li class="nav-item ml-3">
+                        <a href="#" class="btn btn-orange glow px-4 py-2">Get in touch</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==== HERO SECTION ==== -->
+    <section class="hero-fullscreen d-flex align-items-center justify-content-center">
+    <div class="content text-center text-light">
+        <h1 class="mb-3">Welcome Hunter</h1>
+        <p class="lead">Prepare for the hunt.</p>
+    </div>
+    </section>
+
+    <!-- ===== MONSTER HUNTER: WORLD BASIC INFO ===== -->
+<section id="mhw-basic-info" class="py-6 bg-deep text-light position-relative overflow-hidden">
+
+    <!-- VIDEO BACKGROUND -->
+    <video class="bg-video" autoplay muted loop playsinline>
+        <source src="assets/mhw1.mp4" type="video/mp4">
+    </video>
+
+    <!-- DARK OVERLAY agar tulisan tetap terbaca -->
+    <div class="video-overlay"></div>
+
+    <div class="container">
+
+        <!-- Title -->
+        <div class="row mb-5">
+            <div class="col-md-8">
+                <h2 class="display-4 text-orange font-weight-bold">
+                    Monster Hunter: World
+                </h2>
+                <p class="lead">
+                    A wild new world, full of colossal creatures, complex ecosystems,  
+                    and epic hunts that have redefined the action RPG genre.
+                </p>
+            </div>
+        </div>
+
+        <!-- DESCRIPTION + FACT LIST -->
+        <div class="row">
+
+            <!-- Left: Backstory -->
+            <div class="col-md-7 mb-4">
+                <div class="lore-box p-4">
+                    <h4 class="text-orange mb-3">Backstory</h4>
+                    <p>
+                        Monster Hunter: World takes players to the New World, an unknown continent
+                        inhabited by giant monsters and ecosystems that influence each other.
+                        As part of the Fifth Fleet, your task is to research the migration of Elder Dragons and
+                        uncover the mystery behind this phenomenon.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right: Game Facts -->
+            <div class="col-md-5">
+                <div class="fact-card p-4 mb-3">
+                    <h5 class="text-orange">Release Date</h5>
+                    <p>26 January 2018</p>
+                </div>
+
+                <div class="fact-card p-4 mb-3">
+                    <h5 class="text-orange">Developer</h5>
+                    <p>Capcom</p>
+                </div>
+
+                <div class="fact-card p-4 mb-3">
+                    <h5 class="text-orange">Publisher</h5>
+                    <p>Capcom</p>
+                </div>
+
+                <div class="fact-card p-4">
+                    <h5 class="text-orange">Platform</h5>
+                    <p>PS4, Xbox One, PC (Steam)</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="mh-infographic" class="py-6 bg-deep text-light">
+
+    <div class="container">
+
+        <!-- Title -->
+        <div class="text-center mb-5">
+            <h2 class="display-4 text-orange">Monster Hunter Infographic</h2>
+            <p class="lead">A visual insight into the world of hunts, monsters, and weapons.</p>
+        </div>
+
+        <!-- === MONSTER STATS CARDS === -->
+        <div class="row mb-5">
+            <div class="col-md-4">
+                <div class="info-card p-4">
+                    <h4 class="text-orange mb-3">Rathalos</h4>
+                    <p><strong>Habitat:</strong> Ancient Forest</p>
+                    <p><strong>Weakness:</strong> Dragon / Thunder</p>
+                    <p><strong>Temperament:</strong> Aggressive</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="info-card p-4">
+                    <h4 class="text-orange mb-3">Diablos</h4>
+                    <p><strong>Habitat:</strong> Wildspire Waste</p>
+                    <p><strong>Weakness:</strong> Ice</p>
+                    <p><strong>Temperament:</strong> Territorial</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="info-card p-4">
+                    <h4 class="text-orange mb-3">Nergigante</h4>
+                    <p><strong>Habitat:</strong> Elder's Recess</p>
+                    <p><strong>Weakness:</strong> Dragon</p>
+                    <p><strong>Temperament:</strong> Hyper-Aggressive</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- === WEAPON USAGE INFOGRAPHIC === -->
+        <h3 class="mb-4">Weapon Popularity</h3>
+
+        <div class="weapon-bar mb-3">
+            <span>Long Sword</span>
+            <div class="bar"><div class="fill" style="width: 80%;"></div></div>
+        </div>
+
+        <div class="weapon-bar mb-3">
+            <span>Great Sword</span>
+            <div class="bar"><div class="fill" style="width: 65%;"></div></div>
+        </div>
+
+        <div class="weapon-bar mb-3">
+            <span>Bow</span>
+            <div class="bar"><div class="fill" style="width: 50%;"></div></div>
+        </div>
+
+        <div class="weapon-bar mb-5">
+            <span>Charge Blade</span>
+            <div class="bar"><div class="fill" style="width: 40%;"></div></div>
+        </div>
+
+
+        <!-- === HUNT TIMELINE === -->
+        <h3 class="mb-4">Hunt Flow</h3>
+
+        <div class="row text-center mb-5">
+            <div class="col-md-4">
+                <div class="timeline-box p-4">
+                    <h4 class="text-orange">01. Prepare</h4>
+                    <p>Craft potions, sharpen weapons, and choose armor sets.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="timeline-box p-4">
+                    <h4 class="text-orange">02. Track</h4>
+                    <p>Follow footprints, markings, and scoutflies to locate the monster.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="timeline-box p-4">
+                    <h4 class="text-orange">03. Hunt</h4>
+                    <p>Engage the monster, exploit weaknesses, and deliver the final blow.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- BEHIND THE DESIGNS -->
+    <section class="py-6 bg-dark text-white">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 mb-4 mb-lg-0 fade-up">
+                    <p class="text-orange mb-1">Behind the Designs</p>
+                    <h2 class="font-weight-bold">Shaping<br>Experiences That<br>Make Life Simpler</h2>
+                </div>
+
+                <div class="col-lg-6 fade-up-delay">
+                    <p class="mb-4">
+                        I'm a product designer focused on building clean, intuitive interfaces
+                        that solve real-world problems.
+                    </p>
+                    <a href="#" class="btn btn-orange glow px-4 py-2">Get in touch</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- IMAGE GRID -->
+    <section class="py-6 bg-dark">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 mb-4 fade-up">
+                    <div class="placeholder card-hover"></div>
+                </div>
+
+                <div class="col-md-4 mb-4 fade-up-delay">
+                    <div class="placeholder card-hover"></div>
+                </div>
+
+                <div class="col-md-4 mb-4 fade-up-late">
+                    <div class="placeholder card-hover"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED WORK -->
+<section class="py-6 bg-dark text-white">
+    <div class="container">
+        <div class="row mb-5">
+            <div class="col-lg-8 fade-up">
+                <h2 class="font-weight-bold">Featured Work</h2>
+                <p class="text-muted">A selection of projects showcasing clean visuals, thoughtful UX, and strong brand execution.</p>
+            </div>
+        </div>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4 fade-up">
+                <div class="work-card">
+                    <div class="work-img placeholder"></div>
+                    <h5 class="mt-3 font-weight-bold">Minimalist Branding</h5>
+                    <p class="text-muted small">Brand Identity</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4 fade-up-delay">
+                <div class="work-card">
+                    <div class="work-img placeholder"></div>
+                    <h5 class="mt-3 font-weight-bold">Product Interface</h5>
+                    <p class="text-muted small">UI/UX</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4 fade-up-late">
+                <div class="work-card">
+                    <div class="work-img placeholder"></div>
+                    <h5 class="mt-3 font-weight-bold">Packaging Aesthetic</h5>
+                    <p class="text-muted small">Packaging Design</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- CAPABILITIES -->
+<section class="py-6 bg-deep text-white">
+    <div class="container">
+
+        <div class="row mb-5">
+            <div class="col-lg-7 fade-up">
+                <h2 class="font-weight-bold">Capabilities</h2>
+                <p class="text-muted">Practical skills and expertise used to create thoughtful, meaningful digital experiences.</p>
+            </div>
+        </div>
+
+        <div class="row">
+
+            <!-- Skill Card -->
+            <div class="col-md-4 mb-4 fade-up">
+                <div class="skill-card">
+                    <div class="skill-icon"></div>
+                    <h6 class="font-weight-bold mt-3">User Interface Design</h6>
+                    <p class="text-muted small">Clean and functional UI built with modern frameworks.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4 fade-up-delay">
+                <div class="skill-card">
+                    <div class="skill-icon"></div>
+                    <h6 class="font-weight-bold mt-3">Brand Identity</h6>
+                    <p class="text-muted small">Visual identity systems that create personality and impact.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4 fade-up-late">
+                <div class="skill-card">
+                    <div class="skill-icon"></div>
+                    <h6 class="font-weight-bold mt-3">Product Strategy</h6>
+                    <p class="text-muted small">Alignment between design solutions and business value.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4 fade-up">
+                <div class="skill-card">
+                    <div class="skill-icon"></div>
+                    <h6 class="font-weight-bold mt-3">Interaction Design</h6>
+                    <p class="text-muted small">Smooth interactions that enhance user experience.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4 fade-up-delay">
+                <div class="skill-card">
+                    <div class="skill-icon"></div>
+                    <h6 class="font-weight-bold mt-3">Research</h6>
+                    <p class="text-muted small">Understanding user needs through structured inquiry.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4 fade-up-late">
+                <div class="skill-card">
+                    <div class="skill-icon"></div>
+                    <h6 class="font-weight-bold mt-3">Prototype</h6>
+                    <p class="text-muted small">Interactive prototypes to validate ideas early.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- FOOTER -->
+<footer class="footer bg-black text-white pt-5 pb-4">
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <h5 class="font-weight-bold mb-3">Folioblox</h5>
+                <p class="text-muted small">
+                    A portfolio template built to showcase creative work with clarity, structure, and thoughtful design.
+                </p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h6 class="font-weight-bold mb-3">Navigation</h6>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h6 class="font-weight-bold mb-3">Connect</h6>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Behance</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom text-center pt-3 border-top mt-3">
+            <p class="small text-muted mb-0">
+                © 2025 Folioblox — All rights reserved.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+
+    <!-- ===== BLOG SLIDER SECTION ===== -->
+<section class="py-5 bg-dark text-light" id="blog">
+  <div class="container">
+    <h2 class="text-center mb-5 font-weight-bold">Latest Blog Posts</h2>
+
+    <div id="blogCarousel" class="carousel slide" data-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- SLIDE 1 -->
+        <div class="carousel-item active">
+          <div class="row">
+
+            <div class="col-md-4">
+              <div class="card bg-secondary text-light border-0">
+                <img class="card-img-top" src="assets/blog1.jpg" alt="">
+                <div class="card-body">
+                  <h5 class="card-title font-weight-bold">Judul Artikel Pertama</h5>
+                  <p class="card-text">Ringkasan singkat artikel untuk menggambarkan isi konten.</p>
+                  <a href="#" class="btn btn-outline-light btn-sm">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card bg-secondary text-light border-0">
+                <img class="card-img-top" src="assets/blog2.jpg" alt="">
+                <div class="card-body">
+                  <h5 class="card-title font-weight-bold">Artikel Keren Kedua</h5>
+                  <p class="card-text">Deskripsi singkat dengan tone profesional agar lebih menarik.</p>
+                  <a href="#" class="btn btn-outline-light btn-sm">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card bg-secondary text-light border-0">
+                <img class="card-img-top" src="assets/blog3.jpg" alt="">
+                <div class="card-body">
+                  <h5 class="card-title font-weight-bold">Topik Menarik Ketiga</h5>
+                  <p class="card-text">Ringkasan untuk mengajak pembaca membuka postingan blog.</p>
+                  <a href="#" class="btn btn-outline-light btn-sm">Read More</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SLIDE 2 -->
+        <div class="carousel-item">
+          <div class="row">
+
+            <div class="col-md-4">
+              <div class="card bg-secondary text-light border-0">
+                <img class="card-img-top" src="assets/blog4.jpg" alt="">
+                <div class="card-body">
+                  <h5 class="card-title font-weight-bold">Artikel Keempat</h5>
+                  <p class="card-text">Konten tambahan untuk memperluas portofolio artikel.</p>
+                  <a href="#" class="btn btn-outline-light btn-sm">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card bg-secondary text-light border-0">
+                <img class="card-img-top" src="assets/blog5.jpg" alt="">
+                <div class="card-body">
+                  <h5 class="card-title font-weight-bold">Artikel Kelima</h5>
+                  <p class="card-text">Deskripsi singkat artikel informatif dan modern.</p>
+                  <a href="#" class="btn btn-outline-light btn-sm">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card bg-secondary text-light border-0">
+                <img class="card-img-top" src="assets/blog6.jpg" alt="">
+                <div class="card-body">
+                  <h5 class="card-title font-weight-bold">Artikel Keenam</h5>
+                  <p class="card-text">Ringkasan ringan namun menarik untuk dibaca.</p>
+                  <a href="#" class="btn btn-outline-light btn-sm">Read More</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CONTROLS -->
+      <a class="carousel-control-prev" href="#blogCarousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </a>
+      <a class="carousel-control-next" href="#blogCarousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+    <!-- JS -->
+    <script src="assets/bootstrap/js/jquery.min.js"></script>
+    <script src="assets/bootstrap/js/popper.min.js"></script>
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+
+    <!-- Scroll Animation Script -->
+    <script>
+        const elements = document.querySelectorAll('.fade-up, .fade-up-delay, .fade-up-late');
+
+        function reveal() {
+            let windowHeight = window.innerHeight;
+
+            elements.forEach(el => {
+                let top = el.getBoundingClientRect().top;
+                if (top < windowHeight - 40) {
+                    el.classList.add('visible');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', reveal);
+        reveal();
+    </script>
+</body>
+</html>

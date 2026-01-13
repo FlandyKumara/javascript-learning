@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ini punya jajang kepret</title>
+
+    <!-- Bootstrap 4 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style-copy.css">
+
+    <!-- Chart.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR (Sticky + Glass) -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-glass py-3">
+    <div class="container">
+
+        <!-- BRAND WITH LOGO -->
+        <a class="navbar-brand font-weight-bold d-flex align-items-center" href="#">
+            <img src="assets/mhw-logo-navbar.png" alt="MHW Logo" class="mhw-navbar-logo mr-2">
+            <span>Monster Hunter: World</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ml-auto align-items-lg-center">
+                <li class="nav-item mx-2"><a class="nav-link" href="#home" id="homeBtn">Home</a></li>
+                <li class="nav-item mx-2"><a class="nav-link" href="#">About</a></li>
+                <li class="nav-item mx-2"><a class="nav-link" href="#contact" id="contactBtn">Contact</a></li>
+                <li class="nav-item ml-3">
+                    <a href="#buy-mhw" id="buyGameBtn" class="btn btn-orange glow px-4 py-2">Buy Game</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+    <!-- ==== HERO SECTION ==== -->
+    <section id="home" class="hero-cinematic d-flex align-items-center">
+        <div class="hero-overlay"></div>
+
+        <div class="container text-left text-light hero-content">
+            <h1 class="display-2 font-weight-bold text-shadow mhw-fade">
+                Welcome to the New World
+            </h1>
+            <p class="lead font-weight-bold text-shadow mhw-fade">
+                A vast frontier filled with monsters — adapt, hunt, and survive.
+            </p>
+            <a href="#" class="btn btn-lg btn-outline-warning mhw-fade begin-hunt-btn">Begin the Hunt</a>
+         </div>
+</section>
+
+
+    <!-- ===== MONSTER HUNTER: WORLD BASIC INFO ===== -->
+<section id="mhw-basic-info" class="py-6 bg-deep text-light position-relative overflow-hidden">
+
+    <!-- VIDEO BACKGROUND -->
+    <video class="bg-video" autoplay muted loop playsinline>
+        <source src="assets/mhw1.mp4" type="video/mp4">
+    </video>
+
+    <!-- DARK OVERLAY agar tulisan tetap terbaca -->
+    <div class="video-overlay"></div>
+
+    <div class="container">
+
+        <!-- Title -->
+        <div class="row mb-5">
+            <div class="col-md-8">
+                <h2 class="display-4 text-orange font-weight-bold">
+                    Monster Hunter: World
+                </h2>
+                <p class="lead">
+                    A wild new world, full of colossal creatures, complex ecosystems,  
+                    and epic hunts that have redefined the action RPG genre.
+                </p>
+            </div>
+        </div>
+
+        <!-- DESCRIPTION + FACT LIST -->
+        <div class="row">
+
+            <!-- Left: Backstory -->
+            <div class="col-md-7 mb-4">
+                <div class="lore-box p-4">
+                    <h4 class="text-orange mb-3">Overview</h4>
+                    <p>
+                        Monster Hunter: World takes players to the New World, an unknown continent
+                        inhabited by giant monsters and ecosystems that influence each other.
+                        As part of the Fifth Fleet, your task is to research the migration of Elder Dragons and
+                        uncover the mystery behind this phenomenon.
+                    </p>
+                </div>
+                <!-- Additional Lore -->
+            <div class="lore-box p-4 mt-4">
+                <h4 class="text-orange mb-3">Elder Crossing</h4>
+                <p>
+                    Once every decade, elder dragons trek across the sea to travel to the land known as 
+                    the New World in a migration referred to as the Elder Crossing.
+                    To get to the bottom of this mysterious phenomenon, the Guild has formed the 
+                    Research Commission, dispatching them in large fleets to the New World.
+                    As the Commission sends its Fifth Fleet in pursuit of the colossal elder dragon known 
+                    as Zorah Magdaros, one hunter is about to embark on a journey grander than anything 
+                    they could have ever imagined.
+                </p>
+            </div>
+        </div>
+
+            <!-- Right: Game Facts -->
+            <div class="col-md-5">
+                <div class="fact-card p-4 mb-3">
+                    <h5 class="text-orange">Release Date</h5>
+                    <p>26 January 2018</p>
+                </div>
+
+                <div class="fact-card p-4 mb-3 d-flex align-items-center justify-content-between">
+                <div>
+                    <h5 class="text-orange mb-1">Developer</h5>
+                    <p class="mb-0">Capcom</p>
+                </div>
+                <img src="assets/capcomlogo.png" alt="Capcom" class="capcom-logo">
+            </div>
+
+            <div class="fact-card p-4 mb-3 d-flex align-items-center justify-content-between">
+                <div>
+                    <h5 class="text-orange mb-1">Publisher</h5>
+                    <p class="mb-0">Capcom</p>
+                </div>
+                <img src="assets/capcomlogo.png" alt="Capcom" class="capcom-logo">
+            </div>
+            
+                <div class="fact-card p-4">
+                    <h5 class="text-orange">Platform</h5>
+                    <p>PS4, Xbox One, PC (Steam)</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===== MONSTER HUNTER INFOGRAPHIC SECTION ===== -->   
+<section id="mh-infographic" class="py-6 bg-deep text-light">
+
+    <div class="container">
+
+        <!-- Title -->
+        <div class="text-center mb-5">
+            <h2 class="display-4 text-orange">Monster Hunter Infographic</h2>
+            <p class="lead">A visual insight into the world of hunts, monsters, and weapons.</p>
+        </div>
+
+        <!-- === MONSTER STATS CARDS === -->
+        <div class="row mb-5">
+            <div class="col-md-4">
+                <div class="info-card p-4">
+                    <h4 class="text-orange mb-3">Rathalos</h4>
+                    <p><strong>Habitat:</strong> Ancient Forest</p>
+                    <p><strong>Weakness:</strong> Dragon / Thunder</p>
+                    <p><strong>Temperament:</strong> Aggressive</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="info-card p-4">
+                    <h4 class="text-orange mb-3">Diablos</h4>
+                    <p><strong>Habitat:</strong> Wildspire Waste</p>
+                    <p><strong>Weakness:</strong> Ice</p>
+                    <p><strong>Temperament:</strong> Territorial</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="info-card p-4">
+                    <h4 class="text-orange mb-3">Nergigante</h4>
+                    <p><strong>Habitat:</strong> Elder's Recess</p>
+                    <p><strong>Weakness:</strong> Dragon</p>
+                    <p><strong>Temperament:</strong> Hyper-Aggressive</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- === WEAPON USAGE CHART === -->
+        <h3 class="mb-4">Weapon Popularity</h3>
+
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+                <div class="info-card p-4">
+                    <canvas id="weaponChart" height="320"></canvas>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- === HUNT TIMELINE === -->
+        <h3 class="mb-4">Hunt Flow</h3>
+
+        <div class="row text-center mb-5">
+            <div class="col-md-4">
+                <div class="timeline-box p-4">
+                    <h4 class="text-orange">01. Prepare</h4>
+                    <p>Craft potions, sharpen weapons, and choose armor sets.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="timeline-box p-4">
+                    <h4 class="text-orange">02. Track</h4>
+                    <p>Follow footprints, markings, and scoutflies to locate the monster.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="timeline-box p-4">
+                    <h4 class="text-orange">03. Hunt</h4>
+                    <p>Engage the monster, exploit weaknesses, and deliver the final blow.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="ecology-section" class="ecology-wrapper">
+  <div class="container text-center text-white">
+    <h2 class="ecology-title">A World That Breathes Life</h2>
+    <p class="lead">Select a location to learn more about its wildlife and mysteries.</p>
+
+    <!-- MAP BUTTONS -->
+            <div class="ecology-buttons">
+
+            <button class="map-btn active" data-bg="assets/ancient_forest.jpg">
+                <span>01</span> Ancient Forest <span class="arrow">➤</span>
+            </button>
+
+            <button class="map-btn" data-bg="assets/wildspire_waste.jpg">
+                <span>02</span> Wildspire Waste <span class="arrow">➤</span>
+            </button>
+
+            <button class="map-btn" data-bg="assets/coral_highlands.jpg">
+                <span>03</span> Coral Highlands <span class="arrow">➤</span>
+            </button>
+
+            <button class="map-btn" data-bg="assets/rotten_vale.jpg">
+                <span>04</span> Rotten Vale <span class="arrow">➤</span>
+            </button>
+
+            <button class="map-btn" data-bg="assets/elder_recess.jpg">
+                <span>05</span> Elder’s Recess <span class="arrow">➤</span>
+            </button>
+        </div>
+    </div>
+</div>
+</section>
+
+
+<!-- ===== BUY MONSTER HUNTER ===== -->
+<section id="buy-mhw" class="py-6 bg-dark text-white">
+    <div class="container">
+
+        <!-- Title -->
+        <div class="row mb-5 text-center">
+            <div class="col">
+                <p class="text-orange mb-1">Get Ready For The Hunt</p>
+                <h2 class="display-4 font-weight-bold">Buy Monster Hunter: World</h2>
+                <p class="text-muted">Choose your platform and start your journey.</p>
+            </div>
+        </div>
+
+        <!-- PLATFORM CARDS -->
+        <div class="row justify-content-center">
+
+            <!-- STEAM -->
+            <div class="col-md-4 mb-4">
+                <div class="platform-card text-center p-4 h-100">
+                    <h3 class="mb-3">PC (Steam)</h3>
+                    <p class="price">Rp 399.000</p>
+                    <p class="text-muted small">Includes base game + updates</p>
+                    <a href="https://store.steampowered.com/app/582010/Monster_Hunter_World/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-orange btn-block glow">Buy on Steam</a>
+                </div>
+            </div>
+
+            <!-- PLAYSTATION -->
+            <div class="col-md-4 mb-4">
+                <div class="platform-card featured text-center p-4 h-100">
+                    <h3 class="mb-3">PlayStation</h3>
+                    <p class="price">Rp 499.000</p>
+                    <p class="text-muted small">Optimized for PS4 / PS5</p>
+                    <a href="https://store.playstation.com/en-us/product/UP0102-CUSA07713_00-MONSTERHUNTERWORL"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                     class="btn btn-orange btn-block glow">Buy on PlayStation</a>
+                </div>
+            </div>
+
+            <!-- XBOX -->
+            <div class="col-md-4 mb-4">
+                <div class="platform-card text-center p-4 h-100">
+                    <h3 class="mb-3">Xbox</h3>
+                    <p class="price">Rp 499.000</p>
+                    <p class="text-muted small">Optimized for Xbox Series</p>
+                    <a href="https://www.xbox.com/en-us/games/store/monster-hunter-world/bng91pt95lqn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                     class="btn btn-orange btn-block glow">Buy on Xbox</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+ <!-- ===== BLOG SLIDER SECTION ===== -->
+<section class="py-5 bg-dark text-light" id="blog">
+  <div class="container">
+    <h2 class="text-center mb-5 font-weight-bold">Latest News & Articles</h2>
+
+    <div id="blogCarousel" class="carousel slide carousel-fade" data-ride="carousel" data-interval="3500">
+
+      <div class="carousel-inner">
+
+        <!-- SLIDE 1 -->
+        <div class="carousel-item active">
+          <div class="row">
+
+            <div class="col-md-4">
+              <div class="card bg-secondary text-light border-0">
+                <img class="card-img-top" src="assets/blog1.jpg" alt="">
+                <div class="card-body">
+                  <h5 class="card-title font-weight-bold">Rathalos Spotted in Ancient Forest</h5>
+                    <p class="card-text">
+                    Hunters report increased Rathalos activity in the Ancient Forest. Prepare fire resistance and flash pods before engaging.
+                    </p>
+                  <a href="#" class="btn btn-outline-light btn-sm">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card bg-secondary text-light border-0">
+                <img class="card-img-top" src="assets/blog2.jpg" alt="">
+                <div class="card-body">
+                  <h5 class="card-title font-weight-bold">Top 5 Weapons for Solo Hunts</h5>
+                    <p class="card-text">
+                    Struggling to hunt alone? Here are the best weapon choices for efficient and safe solo monster hunts in the New World.
+                    </p>
+                  <a href="#" class="btn btn-outline-light btn-sm">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card bg-secondary text-light border-0">
+                <img class="card-img-top" src="assets/blog3.jpg" alt="">
+                <div class="card-body">
+                 <h5 class="card-title font-weight-bold">How to Farm Zorah Magdaros Materials</h5>
+                    <p class="card-text">
+                    A complete guide to breaking parts and maximizing rewards during the Zorah Magdaros siege mission.
+                    </p>
+
+                  <a href="#" class="btn btn-outline-light btn-sm">Read More</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SLIDE 2 -->
+        <div class="carousel-item">
+          <div class="row">
+
+            <div class="col-md-4">
+              <div class="card bg-secondary text-light border-0">
+                <img class="card-img-top" src="assets/blog4.jpg" alt="">
+                <div class="card-body">
+               <h5 class="card-title font-weight-bold">Nergigante: Weaknesses & Strategy Guide</h5>
+                    <p class="card-text">
+                    Learn how to counter Nergigante’s aggressive attacks and exploit its weaknesses to end the hunt faster.
+                    </p>
+
+                  <a href="#" class="btn btn-outline-light btn-sm">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card bg-secondary text-light border-0">
+                <img class="card-img-top" src="assets/blog5.jpg" alt="">
+                <div class="card-body">
+                <h5 class="card-title font-weight-bold">Best Armor Sets for High Rank Hunts</h5>
+                    <p class="card-text">
+                    Optimize your survivability and damage output with these recommended armor builds for High Rank missions.
+                    </p>
+
+                  <a href="#" class="btn btn-outline-light btn-sm">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card bg-secondary text-light border-0">
+                <img class="card-img-top" src="assets/blog6.jpg" alt="">
+                <div class="card-body">
+              <h5 class="card-title font-weight-bold">New Event Quests Are Live This Week</h5>
+                    <p class="card-text">
+                Limited-time event quests are now available. Hunt rare monsters and earn exclusive armor and weapons.
+                </p>
+
+                  <a href="#" class="btn btn-outline-light btn-sm">Read More</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CONTROLS -->
+      <a class="carousel-control-prev" href="#blogCarousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </a>
+      <a class="carousel-control-next" href="#blogCarousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+    <!-- FOOTER -->
+<footer id="contact" class="footer bg-black text-white pt-5 pb-4">
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <h5 class="font-weight-bold mb-3">Monster Hunter: World</h5>
+                <p class="text-muted small">
+                    Over 25 Million Copies Shipped Worldwide. Join the Hunt Today! 
+                </p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h6 class="font-weight-bold mb-3">Navigation</h6>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h6 class="font-weight-bold mb-3">Connect</h6>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Steam</a></li>
+                    <li><a href="#">PlayStation</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom text-center pt-3 border-top mt-3">
+            <p class="small text-muted mb-0">
+                © 2018 Monster Hunter: World - All rights reserved. Capcom Co., Ltd. All trademarks are property of their respective owners.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+    <!-- JS -->
+   <!--script src="assets/bootstrap/js/jquery.min.js"></script-->
+   <!--script src="assets/bootstrap/js/popper.min.js"></script-->
+   <!--script src="assets/bootstrap/js/bootstrap.min.js"></script-->
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="js/custom.js"></script>
+
+    <!-- Scroll Animation Script -->
+    <script>
+        const elements = document.querySelectorAll('.fade-up, .fade-up-delay, .fade-up-late');
+
+        function reveal() {
+            let windowHeight = window.innerHeight;
+
+            elements.forEach(el => {
+                let top = el.getBoundingClientRect().top;
+                if (top < windowHeight - 40) {
+                    el.classList.add('visible');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', reveal);
+        reveal();
+    </script>
+</body>
+</html>
